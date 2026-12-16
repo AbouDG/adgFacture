@@ -17,8 +17,8 @@ function getSupabaseEnv() {
 }
 
 export function createClient() {
-  const { url, key } = getSupabaseEnv();
   const cookieStore = cookies();
+  const { url, key } = getSupabaseEnv();
 
   return createServerClient<Database>(url, key, {
     cookies: {

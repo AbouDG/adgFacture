@@ -36,6 +36,11 @@ const config: Config = {
       },
       fontFamily: {
         sans: ["var(--font-inter)", "Inter", "system-ui", "sans-serif"],
+        display: [
+          "var(--font-bricolage)",
+          "var(--font-inter)",
+          "sans-serif",
+        ],
       },
       borderRadius: {
         xl: "0.75rem",
